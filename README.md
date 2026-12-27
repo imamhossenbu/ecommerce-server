@@ -1,8 +1,32 @@
+<div align="center">
+
+<img src="docs/images/cover.webp" width="100%" alt="E-commerce API cover with a sample of its code">
+
 # E-commerce API
 
-E-commerce API: products, reviews, orders, image uploads and SSLCommerz payments. Express and MongoDB.
+**Products, reviews, orders, image uploads and payments for an online store**
 
-**Live:** https://ecommerce-server-pied-nine.vercel.app
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary">
+
+<a href="https://ecommerce-server-pied-nine.vercel.app"><b>Live API</b></a> &nbsp;·&nbsp; <a href="https://github.com/imamhossenbu/ecommerce-with-next"><b>ecommerce-with-next</b></a>
+
+</div>
+
+---
+
+## The app it powers
+
+Screens from the Seoul Mirage store, which uses this API.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/screen-1.webp" alt="Bestsellers"><br><sub>Bestsellers</sub></td>
+<td width="50%"><img src="docs/images/screen-2.webp" alt="Shop by category"><br><sub>Shop by category</sub></td>
+</tr>
+</table>
 
 ## Features
 
